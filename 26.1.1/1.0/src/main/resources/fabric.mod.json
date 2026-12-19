@@ -1,0 +1,28 @@
+{
+	"schemaVersion": 1,
+	"id": "pazextra",
+	"version": "${version}",
+	"name": "Plants & Zombies Extra: Random Gifts",
+	"description": "Spawn with a Random Sun Gift Box! Use it to spend sun (plantz:sun, amount set by gamerule pazextra:gift_sun_cost, default 10) for a random prize from the Plants & Zombies mod or vanilla Minecraft.",
+	"authors": [
+		"EricOneHe"
+	],
+	"license": "MIT",
+	"icon": "assets/pazextra/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.ericonhe.pazextra.PazExtraMain"
+		],
+		"client": [
+			"com.ericonhe.pazextra.client.PazExtraClient"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.18.4",
+		"minecraft": "~${minecraft_version}",
+		"java": ">=25",
+		"fabric-api": "*",
+		"plantz": "${plantz_dep}"
+	}
+}
