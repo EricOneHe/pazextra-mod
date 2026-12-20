@@ -24,8 +24,8 @@ SS = 4              # supersampling factor
 FILL = 0.90         # fraction of the icon filled by the largest projected dimension
 SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
 SOURCE_ROOT = os.path.dirname(SCRIPT_DIR)
-VERSIONS = ["26.1", "26.1.1", "26.1.2", "26.3"]
-GLB_PATH = os.path.join(SOURCE_ROOT, "26.1", "1.0", "src", "main", "resources",
+VERSIONS = ["26.1.x", "26.3"]
+GLB_PATH = os.path.join(SOURCE_ROOT, "26.1.x", "1.0", "src", "main", "resources",
                         "assets", "pazextra", "gltf", "gift.glb")
 
 # --- Minecraft GUI item presentation --------------------------------------

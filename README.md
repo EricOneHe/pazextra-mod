@@ -8,7 +8,7 @@ Every player receives a **Random Sun Gift Box** on join. Use the box to spend su
 
 ## Summary
 
-Plants & Zombies Extra: Random Gifts is a small Fabric add-on for Plants & Zombies. On joining a world, every player gets a Random Sun Gift Box (`pazextra:random_gift`). Using the box spends 10 sun (`plantz:sun`, adjustable via the gamerule `pazextra:gift_sun_cost`, `0` = free) and grants one random item from a pool of 144: 107 items from Plants & Zombies and 37 vanilla items. Rewards go to the inventory, or drop at the player's feet when it is full. The gift box is drawn with a custom 3D model (`gift.glb`) and has a matching 128x128 mod icon. The source is split into four self-contained Gradle projects, one per supported Minecraft version (26.1, 26.1.1, 26.1.2, 26.3). The mod requires Fabric API, Plants & Zombies and Java 25, and includes English and Simplified Chinese translations.
+Plants & Zombies Extra: Random Gifts is a small Fabric add-on for Plants & Zombies. On joining a world, every player gets a Random Sun Gift Box (`pazextra:random_gift`). Using the box spends 10 sun (`plantz:sun`, adjustable via the gamerule `pazextra:gift_sun_cost`, `0` = free) and grants one random item from a pool of 144: 107 items from Plants & Zombies and 37 vanilla items. Rewards go to the inventory, or drop at the player's feet when it is full. The gift box is drawn with a custom 3D model (`gift.glb`) and has a matching 128x128 mod icon. The source is split into two self-contained Gradle projects: one for the whole 26.1.x series (26.1, 26.1.1 and 26.1.2, which share one JAR) and one for 26.3. The mod requires Fabric API, Plants & Zombies and Java 25, and includes English and Simplified Chinese translations.
 
 ## Features
 
@@ -24,7 +24,7 @@ Plants & Zombies Extra: Random Gifts is a small Fabric add-on for Plants & Zombi
 
 | Component | Version |
 |---|---|
-| Minecraft | 26.1, 26.1.1, 26.1.2 or 26.3 (use the matching build) |
+| Minecraft | 26.1, 26.1.1, 26.1.2 or 26.3 (26.1 to 26.1.2 share one JAR) |
 | Fabric Loader | >= 0.18.4 |
 | Java | 25 |
 | Fabric API | any version for the matching Minecraft version |
@@ -35,9 +35,7 @@ Plants & Zombies Extra: Random Gifts is a small Fabric add-on for Plants & Zombi
 1. Install Fabric Loader for your Minecraft version.
 2. Put Fabric API, Plants & Zombies and the matching JAR from the [Releases page](https://github.com/EricOneHe/pazextra-mod/releases/latest) into your `mods` folder.
 3. Choose the file for your Minecraft version:
-   - `pazextra-random-gifts-1.0-mc26.1.jar` — Minecraft 26.1
-   - `pazextra-random-gifts-1.0-mc26.1.1.jar` — Minecraft 26.1.1
-   - `pazextra-random-gifts-1.0-mc26.1.2.jar` — Minecraft 26.1.2
+   - `pazextra-random-gifts-1.0-mc26.1.x.jar` — Minecraft 26.1, 26.1.1 or 26.1.2
    - `pazextra-random-gifts-1.0-mc26.3.jar` — Minecraft 26.3
 
 ## Gamerules
@@ -50,10 +48,10 @@ Plants & Zombies Extra: Random Gifts is a small Fabric add-on for Plants & Zombi
 
 Requirements: **JDK 25** and **Gradle 9.8+** (the project uses Fabric Loom 1.19).
 
-Each Minecraft version is a self-contained Gradle project:
+Each Minecraft version family is a self-contained Gradle project:
 
 ```bash
-cd 26.1/1.0        # or 26.1.1/1.0, 26.1.2/1.0, 26.3/1.0
+cd 26.1.x/1.0      # or 26.3/1.0
 gradle build
 ```
 
@@ -67,9 +65,7 @@ gradle.bat build
 ## Repository layout
 
 ```text
-26.1/1.0/       Gradle project for Minecraft 26.1
-26.1.1/1.0/     Gradle project for Minecraft 26.1.1
-26.1.2/1.0/     Gradle project for Minecraft 26.1.2
+26.1.x/1.0/     Gradle project for Minecraft 26.1, 26.1.1 and 26.1.2 (one JAR for all three)
 26.3/1.0/       Gradle project for Minecraft 26.3
 tools/render_icon.py   Offline renderer that draws the 128x128 mod icon from gift.glb
 READMEs/        Translations (Simplified Chinese, Japanese)

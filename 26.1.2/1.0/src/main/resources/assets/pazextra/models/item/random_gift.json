@@ -1,7 +1,0 @@
-{
-	"parent": "minecraft:block/block",
-	"textures": {
-		"layer0": "pazextra:item/random_gift",
-		"particle": "pazextra:item/random_gift"
-	}
-}

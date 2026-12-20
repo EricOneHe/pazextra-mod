@@ -1,7 +1,0 @@
-{
-	"item.pazextra.random_gift": "随机阳光礼盒",
-	"message.pazextra.gift.success": "礼盒开启！你获得了 %s！",
-	"message.pazextra.gift.no_sun": "阳光不足！开启礼盒需要 %s 个阳光。",
-	"gamerule.pazextra.gift_sun_cost": "随机礼盒阳光消耗",
-	"gamerule.pazextra.gift_sun_cost.description": "每次使用随机阳光礼盒所消耗的阳光（plantz:sun）数量。"
-}

@@ -1,7 +1,0 @@
-{
-	"item.pazextra.random_gift": "Random Sun Gift Box",
-	"message.pazextra.gift.success": "Gift opened! You got %s!",
-	"message.pazextra.gift.no_sun": "Not enough sun! You need %s sun to open the gift.",
-	"gamerule.pazextra.gift_sun_cost": "Random Gift sun cost",
-	"gamerule.pazextra.gift_sun_cost.description": "Sun (plantz:sun) spent each time the Random Sun Gift Box is used."
-}

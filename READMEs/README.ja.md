@@ -20,7 +20,7 @@
 
 | コンポーネント | バージョン |
 |---|---|
-| Minecraft | 26.1、26.1.1、26.1.2、26.3 のいずれか（対応するビルドを使用） |
+| Minecraft | 26.1、26.1.1、26.1.2、26.3 のいずれか（26.1～26.1.2 は 1 つの JAR で対応） |
 | Fabric Loader | >= 0.18.4 |
 | Java | 25 |
 | Fabric API | 対応する Minecraft バージョン用のもの |
@@ -31,9 +31,7 @@
 1. お使いの Minecraft バージョンに Fabric Loader をインストールします。
 2. Fabric API、Plants & Zombies、および [Releases ページ](https://github.com/EricOneHe/pazextra-mod/releases/latest) からダウンロードした対応バージョンの JAR を `mods` フォルダーに入れます。
 3. Minecraft のバージョンに合わせてファイルを選びます：
-   - `pazextra-random-gifts-1.0-mc26.1.jar` — Minecraft 26.1
-   - `pazextra-random-gifts-1.0-mc26.1.1.jar` — Minecraft 26.1.1
-   - `pazextra-random-gifts-1.0-mc26.1.2.jar` — Minecraft 26.1.2
+   - `pazextra-random-gifts-1.0-mc26.1.x.jar` — Minecraft 26.1、26.1.1、26.1.2
    - `pazextra-random-gifts-1.0-mc26.3.jar` — Minecraft 26.3
 
 ## ゲームルール
@@ -46,10 +44,10 @@
 
 **JDK 25** と **Gradle 9.8 以上**が必要です（Fabric Loom 1.19 を使用）。
 
-Minecraft のバージョンごとに独立した Gradle プロジェクトになっています：
+対応する Minecraft のバージョン系列ごとに独立した Gradle プロジェクトになっています：
 
 ```bash
-cd 26.1/1.0        # または 26.1.1/1.0、26.1.2/1.0、26.3/1.0
+cd 26.1.x/1.0      # または 26.3/1.0
 gradle build
 ```
 
@@ -63,9 +61,7 @@ gradle.bat build
 ## リポジトリ構成
 
 ```text
-26.1/1.0/       Minecraft 26.1 用 Gradle プロジェクト
-26.1.1/1.0/     Minecraft 26.1.1 用 Gradle プロジェクト
-26.1.2/1.0/     Minecraft 26.1.2 用 Gradle プロジェクト
+26.1.x/1.0/     Minecraft 26.1・26.1.1・26.1.2 用 Gradle プロジェクト（1 つの JAR で対応）
 26.3/1.0/       Minecraft 26.3 用 Gradle プロジェクト
 tools/render_icon.py   gift.glb から 128x128 の MOD アイコンをオフライン描画するスクリプト
 READMEs/        他言語の README（簡体字中国語、日本語）
