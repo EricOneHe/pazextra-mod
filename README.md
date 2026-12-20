@@ -6,6 +6,10 @@ A Fabric add-on mod for [Plants & Zombies](https://modrinth.com/mod/plants-and-z
 
 Every player receives a **Random Sun Gift Box** on join. Use the box to spend sun (`plantz:sun`) and roll a random prize from the Plants & Zombies mod or vanilla Minecraft.
 
+## Summary
+
+Plants & Zombies Extra: Random Gifts is a small Fabric add-on for Plants & Zombies. On joining a world, every player gets a Random Sun Gift Box (`pazextra:random_gift`). Using the box spends 10 sun (`plantz:sun`, adjustable via the gamerule `pazextra:gift_sun_cost`, `0` = free) and grants one random item from a pool of 144: 107 items from Plants & Zombies and 37 vanilla items. Rewards go to the inventory, or drop at the player's feet when it is full. The gift box is drawn with a custom 3D model (`gift.glb`) and has a matching 128x128 mod icon. The source is split into four self-contained Gradle projects, one per supported Minecraft version (26.1, 26.1.1, 26.1.2, 26.3). The mod requires Fabric API, Plants & Zombies and Java 25, and includes English and Simplified Chinese translations.
+
 ## Features
 
 - **Gift on join**: when a player joins the world and has no gift box in their inventory, one Random Sun Gift Box (`pazextra:random_gift`) is added; if the inventory is full it is dropped at the player's feet.
