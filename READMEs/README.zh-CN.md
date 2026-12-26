@@ -8,7 +8,7 @@
 
 ## 概要
 
-Plants & Zombies Extra: Random Gifts 是 Plants & Zombies 的一个轻量 Fabric 扩展模组。玩家进入世界时会自动获得一个随机阳光礼盒（`pazextra:random_gift`）；右键使用会消耗 10 个阳光（`plantz:sun`，可通过游戏规则 `pazextra:gift_sun_cost` 调整，`0` 为免费），并从 144 种物品中随机获得一件：Plants & Zombies 物品 107 种 + 原版物品 37 种。奖励放进物品栏，背包满时掉落在脚边。礼盒使用自定义 3D 模型（`gift.glb`）渲染，并配有 128x128 的模组图标。源码分为两个独立的 Gradle 工程：一个对应整个 26.1.x 系列（26.1、26.1.1、26.1.2 共用一个 JAR），一个对应 26.3。模组依赖 Fabric API、Plants & Zombies 与 Java 25，内置英文与简体中文。
+Plants & Zombies Extra: Random Gifts 是 Plants & Zombies 的一个轻量 Fabric 扩展模组。玩家进入世界时会自动获得一个随机阳光礼盒（`pazextra:random_gift`）；右键使用会消耗 10 个阳光（`plantz:sun`，可通过游戏规则 `pazextra:gift_sun_cost` 调整，`0` 为免费），并从 144 种物品中随机获得一件：Plants & Zombies 物品 107 种 + 原版物品 37 种。奖励放进物品栏，背包满时掉落在脚边。礼盒也可以用 8 个阳光围住一个箱子合成。礼盒使用自定义 3D 模型（`gift.glb`）渲染，并配有 128x128 的模组图标。源码分为两个独立的 Gradle 工程：一个对应整个 26.1.x 系列（26.1、26.1.1、26.1.2 共用一个 JAR），一个对应 26.3。模组依赖 Fabric API、Plants & Zombies 与 Java 25，内置英文与简体中文。
 
 ## 功能
 
@@ -17,6 +17,7 @@ Plants & Zombies Extra: Random Gifts 是 Plants & Zombies 的一个轻量 Fabric
   - 阳光消耗默认 **10** 个 `plantz:sun`，可通过游戏规则 `pazextra:gift_sun_cost` 调整（例如 `/gamerule pazextra:gift_sun_cost 20`，设为 `0` 则免费）；创建世界界面里也能修改。
   - 奖励池共 **144** 种物品：Plants & Zombies 物品 107 种 + 原版物品 37 种。当前安装的 Plants & Zombies 版本里不存在的条目会在运行时被自动跳过。
   - 奖励放进玩家物品栏；背包已满时掉落在玩家旁边。
+- **合成配方**：8 个阳光（`plantz:sun`）围住 1 个箱子（`minecraft:chest`）可合成 1 个随机阳光礼盒；拿到箱子后配方会在配方书中解锁。
 - **3D 物品模型**：礼盒外观来自 Blockbench 模型 `Gift.glb`（31 个网格、186 个四边形），由客户端在资源重载时解析并烘焙；GUI、手持与掉落物显示使用标准立体物品的变换。
 - **语言**：内置英文（`en_us`）与简体中文（`zh_cn`）。
 

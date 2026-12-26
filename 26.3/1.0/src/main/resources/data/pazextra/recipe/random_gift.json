@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "sss",
+    "scs",
+    "sss"
+  ],
+  "key": {
+    "s": "plantz:sun",
+    "c": "minecraft:chest"
+  },
+  "result": {
+    "id": "pazextra:random_gift",
+    "count": 1
+  }
+}

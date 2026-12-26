@@ -8,7 +8,7 @@ Every player receives a **Random Sun Gift Box** on join. Use the box to spend su
 
 ## Summary
 
-Plants & Zombies Extra: Random Gifts is a small Fabric add-on for Plants & Zombies. On joining a world, every player gets a Random Sun Gift Box (`pazextra:random_gift`). Using the box spends 10 sun (`plantz:sun`, adjustable via the gamerule `pazextra:gift_sun_cost`, `0` = free) and grants one random item from a pool of 144: 107 items from Plants & Zombies and 37 vanilla items. Rewards go to the inventory, or drop at the player's feet when it is full. The gift box is drawn with a custom 3D model (`gift.glb`) and has a matching 128x128 mod icon. The source is split into two self-contained Gradle projects: one for the whole 26.1.x series (26.1, 26.1.1 and 26.1.2, which share one JAR) and one for 26.3. The mod requires Fabric API, Plants & Zombies and Java 25, and includes English and Simplified Chinese translations.
+Plants & Zombies Extra: Random Gifts is a small Fabric add-on for Plants & Zombies. On joining a world, every player gets a Random Sun Gift Box (`pazextra:random_gift`). Using the box spends 10 sun (`plantz:sun`, adjustable via the gamerule `pazextra:gift_sun_cost`, `0` = free) and grants one random item from a pool of 144: 107 items from Plants & Zombies and 37 vanilla items. Rewards go to the inventory, or drop at the player's feet when it is full. The box can also be crafted from 8 sun around a chest. The gift box is drawn with a custom 3D model (`gift.glb`) and has a matching 128x128 mod icon. The source is split into two self-contained Gradle projects: one for the whole 26.1.x series (26.1, 26.1.1 and 26.1.2, which share one JAR) and one for 26.3. The mod requires Fabric API, Plants & Zombies and Java 25, and includes English and Simplified Chinese translations.
 
 ## Features
 
@@ -17,6 +17,7 @@ Plants & Zombies Extra: Random Gifts is a small Fabric add-on for Plants & Zombi
   - The sun cost defaults to **10** `plantz:sun` items. Change it with the gamerule `pazextra:gift_sun_cost` (for example `/gamerule pazextra:gift_sun_cost 20`; `0` makes it free). It can also be edited in the world creation screen.
   - Rewards come from a pool of **144 items**: 107 Plants & Zombies items plus 37 vanilla items. Entries that do not exist in the installed Plants & Zombies version are skipped at runtime.
   - Rewards are placed in the player's inventory; if the inventory is full the reward is dropped next to the player.
+- **Crafting recipe**: 8 sun (`plantz:sun`) around a chest (`minecraft:chest`) craft one Random Sun Gift Box; the recipe unlocks in the recipe book once you have a chest.
 - **3D item model**: the gift box is drawn from the Blockbench model `Gift.glb` (31 meshes, 186 quads), parsed and baked at resource reload time by the client code. GUI, held and dropped-item views use the standard block-item display transforms.
 - **Languages**: English (`en_us`) and Simplified Chinese (`zh_cn`) are included.
 
