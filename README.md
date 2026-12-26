@@ -36,8 +36,8 @@ Plants & Zombies Extra: Random Gifts is a small Fabric add-on for Plants & Zombi
 1. Install Fabric Loader for your Minecraft version.
 2. Put Fabric API, Plants & Zombies and the matching JAR from the [Releases page](https://github.com/EricOneHe/pazextra-mod/releases/latest) into your `mods` folder.
 3. Choose the file for your Minecraft version:
-   - `pazextra-random-gifts-1.0-mc26.1.x.jar` — Minecraft 26.1, 26.1.1 or 26.1.2
-   - `pazextra-random-gifts-1.0-mc26.3.jar` — Minecraft 26.3
+   - `pazextra-random-gifts-1.1-mc26.1.x.jar` — Minecraft 26.1, 26.1.1 or 26.1.2
+   - `pazextra-random-gifts-1.1-mc26.3.jar` — Minecraft 26.3
 
 ## Gamerules
 
@@ -52,11 +52,11 @@ Requirements: **JDK 25** and **Gradle 9.8+** (the project uses Fabric Loom 1.19)
 Each Minecraft version family is a self-contained Gradle project:
 
 ```bash
-cd 26.1.x/1.0      # or 26.3/1.0
+cd 26.1.x/1.1      # or 26.3/1.1
 gradle build
 ```
 
-Set `JAVA_HOME` to a JDK 25 installation if it is not the default. The JAR is written to `build/libs/pazextra-random-gifts-1.0.jar`. On Windows:
+Set `JAVA_HOME` to a JDK 25 installation if it is not the default. The JAR is written to `build/libs/pazextra-random-gifts-1.1.jar`. On Windows:
 
 ```bat
 set JAVA_HOME=D:\path\to\jdk-25
@@ -66,8 +66,10 @@ gradle.bat build
 ## Repository layout
 
 ```text
-26.1.x/1.0/     Gradle project for Minecraft 26.1, 26.1.1 and 26.1.2 (one JAR for all three)
-26.3/1.0/       Gradle project for Minecraft 26.3
+26.1.x/1.1/     Gradle project for Minecraft 26.1, 26.1.1 and 26.1.2 (one JAR for all three)
+26.3/1.1/       Gradle project for Minecraft 26.3
+26.1.x/1.0/     Source of the previous version 1.0
+26.3/1.0/       Source of the previous version 1.0
 tools/render_icon.py   Offline renderer that draws the 128x128 mod icon from gift.glb
 READMEs/        Translations (Simplified Chinese, Japanese)
 ```

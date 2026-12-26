@@ -11,7 +11,7 @@ Minecraft draws the item in an inventory slot:
 - cutout alpha, nearest texture sampling, transparent background, 4x supersampling
 
 Usage: python render_icon.py
-Writes: ../<version>/1.0/src/main/resources/assets/pazextra/icon.png for all versions
+Writes: ../<version>/<mod version>/src/main/resources/assets/pazextra/icon.png for all versions
 """
 import json
 import os
@@ -25,7 +25,8 @@ FILL = 0.90         # fraction of the icon filled by the largest projected dimen
 SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
 SOURCE_ROOT = os.path.dirname(SCRIPT_DIR)
 VERSIONS = ["26.1.x", "26.3"]
-GLB_PATH = os.path.join(SOURCE_ROOT, "26.1.x", "1.0", "src", "main", "resources",
+MOD_VERSION = "1.1"
+GLB_PATH = os.path.join(SOURCE_ROOT, "26.1.x", MOD_VERSION, "src", "main", "resources",
                         "assets", "pazextra", "gltf", "gift.glb")
 
 # --- Minecraft GUI item presentation --------------------------------------
@@ -384,7 +385,7 @@ def main():
     png = png_encode(SIZE, SIZE, rgba)
     written = []
     for v in VERSIONS:
-        out = os.path.join(SOURCE_ROOT, v, "1.0", "src", "main", "resources",
+        out = os.path.join(SOURCE_ROOT, v, MOD_VERSION, "src", "main", "resources",
                            "assets", "pazextra", "icon.png")
         with open(out, "wb") as f:
             f.write(png)

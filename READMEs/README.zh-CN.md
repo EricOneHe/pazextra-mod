@@ -36,8 +36,8 @@ Plants & Zombies Extra: Random Gifts 是 Plants & Zombies 的一个轻量 Fabric
 1. 为你的 Minecraft 版本安装 Fabric Loader。
 2. 把 Fabric API、Plants & Zombies 以及 [Releases 页面](https://github.com/EricOneHe/pazextra-mod/releases/latest)里对应版本的 JAR 放进 `mods` 文件夹。
 3. 按游戏版本选择文件：
-   - `pazextra-random-gifts-1.0-mc26.1.x.jar` — Minecraft 26.1、26.1.1 或 26.1.2
-   - `pazextra-random-gifts-1.0-mc26.3.jar` — Minecraft 26.3
+   - `pazextra-random-gifts-1.1-mc26.1.x.jar` — Minecraft 26.1、26.1.1 或 26.1.2
+   - `pazextra-random-gifts-1.1-mc26.3.jar` — Minecraft 26.3
 
 ## 游戏规则
 
@@ -52,11 +52,11 @@ Plants & Zombies Extra: Random Gifts 是 Plants & Zombies 的一个轻量 Fabric
 每个 Minecraft 版本系列都是一个独立的 Gradle 工程：
 
 ```bash
-cd 26.1.x/1.0      # 或 26.3/1.0
+cd 26.1.x/1.1      # 或 26.3/1.1
 gradle build
 ```
 
-如果默认 Java 不是 JDK 25，请先把 `JAVA_HOME` 指向 JDK 25。构建产物为 `build/libs/pazextra-random-gifts-1.0.jar`。Windows 下：
+如果默认 Java 不是 JDK 25，请先把 `JAVA_HOME` 指向 JDK 25。构建产物为 `build/libs/pazextra-random-gifts-1.1.jar`。Windows 下：
 
 ```bat
 set JAVA_HOME=D:\path\to\jdk-25
@@ -66,8 +66,10 @@ gradle.bat build
 ## 仓库结构
 
 ```text
-26.1.x/1.0/     Minecraft 26.1、26.1.1、26.1.2 的 Gradle 工程（三者共用同一个 JAR）
-26.3/1.0/       Minecraft 26.3 的 Gradle 工程
+26.1.x/1.1/     Minecraft 26.1、26.1.1、26.1.2 的 Gradle 工程（三者共用同一个 JAR）
+26.3/1.1/       Minecraft 26.3 的 Gradle 工程
+26.1.x/1.0/     上一版本 1.0 的源码
+26.3/1.0/       上一版本 1.0 的源码
 tools/render_icon.py   从 gift.glb 离线渲染 128x128 模组图标的脚本
 READMEs/        其他语言说明（简体中文、日文）
 ```
